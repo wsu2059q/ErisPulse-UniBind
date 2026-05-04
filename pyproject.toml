@@ -1,0 +1,22 @@
+[project]
+name = "ErisPulse-UniBind"
+version = "1.0.0"
+description = "跨平台用户身份绑定模块，通过验证码关联不同平台的同一用户"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [ { name = "wsu2059q", email = "wsu2059@qq.com" } ]
+dependencies = []
+
+[project.urls]
+"homepage" = "https://github.com/ErisPulse/ErisPulse-UniBind"
+
+[project.entry-points."erispulse.module"]
+"UniBind" = "ErisPulse_UniBind:Main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["ErisPulse_UniBind*"]
