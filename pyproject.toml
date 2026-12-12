@@ -1,6 +1,6 @@
 [project]
 name = "ErisPulse-UniBind"
-version = "1.0.0"
+version = "1.0.1"
 description = "跨平台用户身份绑定模块，通过验证码关联不同平台的同一用户"
 readme = "README.md"
 requires-python = ">=3.10"
